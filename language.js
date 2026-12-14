@@ -1,0 +1,41 @@
+// Run before rendering so visitors don't see the wrong language first.
+(() => {
+  const key = 'preferredLanguage';
+  const url = new URL(location.href);
+  const current = document.documentElement.lang;
+  let saved;
+  try {
+    saved = localStorage.getItem(key);
+  } catch {
+    // Storage may be disabled. Explicit language links still work.
+  }
+
+  const browserLanguage = (navigator.languages || [navigator.language])
+    .map(tag => tag.toLowerCase().split('-')[0])
+    .find(lang => lang === 'en' || lang === 'es');
+  const preferred = saved === 'en' || saved === 'es' ? saved : browserLanguage;
+
+  // Spanish URLs are explicit. The default English routes also serve as entry points.
+  if (current === 'en' && preferred === 'es' && url.searchParams.get('lang') !== 'en') {
+    const page = url.pathname.endsWith('/CV.html') ? 'CV.es.html' : 'index.es.html';
+    location.replace(page + url.search + url.hash);
+    return;
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const link = document.querySelector('.lang-switch a, .nav-lang a');
+    // Carry an explicit English choice across pages even when storage is blocked.
+    if (link.hreflang === 'en') {
+      link.search = '?lang=en';
+    } else if (url.searchParams.get('lang') === 'en' && saved !== 'en') {
+      document.querySelector('.cv-btn, .nav-logo').search = '?lang=en';
+    }
+    link.addEventListener('click', () => {
+      try {
+        localStorage.setItem(key, link.hreflang);
+      } catch {
+        // Keep navigation available without persistent storage.
+      }
+    });
+  });
+})();

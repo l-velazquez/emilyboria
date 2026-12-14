@@ -4,8 +4,8 @@
   "description": "Academic profile and CV of Emily Thaís Boria-Figueroa",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fffdf8",
-  "theme_color": "#fffdf8",
+  "background_color": "#fff4f2",
+  "theme_color": "#fff4f2",
   "orientation": "portrait-primary",
   "icons": [
     {
