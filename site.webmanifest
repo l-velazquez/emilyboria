@@ -1,11 +1,11 @@
 {
-  "name": "Your Application Name",
-  "short_name": "App",
-  "description": "Application description",
+  "name": "Emily Thaís Boria-Figueroa",
+  "short_name": "Emily Boria",
+  "description": "Academic profile and CV of Emily Thaís Boria-Figueroa",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#fffdf8",
+  "theme_color": "#fffdf8",
   "orientation": "portrait-primary",
   "icons": [
     {
@@ -28,7 +28,7 @@
     }
   ],
   "categories": [
-    "productivity"
+    "education"
   ],
   "lang": "en",
   "dir": "ltr"

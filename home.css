@@ -1,0 +1,137 @@
+* { box-sizing: border-box; margin: 0; }
+
+:root {
+  --paper: #fffdf8;
+  --ink: #2d1810;
+  --rust: #ad3916;
+  --orange: #ff9a2e;
+  --sun: #ffd234;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 5rem 5vw;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.5 "Josefin Sans", sans-serif;
+}
+
+.flowers { position: fixed; inset: 0; overflow: hidden; pointer-events: none; }
+.flower { position: absolute; width: var(--size); }
+.flower--1 { --size: min(31vw, 48vh); left: -8vw; top: -12vh; opacity: .68; }
+.flower--2 { --size: min(34vw, 50vh); right: -9vw; bottom: -13vh; opacity: .68; }
+.flower--3 { --size: 9vw; right: 20%; top: -3vw; opacity: .65; }
+.flower--4 { --size: 11vw; bottom: -3vw; left: 18%; opacity: .55; }
+.flower--5 { --size: 8vw; right: -3vw; top: 32%; opacity: .52; }
+
+.lang-switch {
+  position: absolute;
+  top: 1.25rem;
+  right: 4vw;
+  display: flex;
+  align-items: center;
+  color: #ae8974;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.lang-switch a, .lang-switch [aria-current] {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.lang-switch [aria-current], .lang-switch a:hover {
+  color: var(--rust);
+  text-decoration: underline 2px var(--orange);
+  text-underline-offset: .4em;
+}
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+
+.content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: min(7vw, 6rem);
+  text-align: center;
+}
+.portrait {
+  position: relative;
+  width: min(29vw, 24rem);
+  aspect-ratio: 1;
+  padding: 6px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sun), var(--orange));
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  border: 6px solid var(--paper);
+}
+.flower--6 { --size: 33%; left: -4%; bottom: 1%; transform: rotate(-12deg); }
+
+.name {
+  font: 400 min(8.7vw, 7.3rem)/1 "Mrs Saint Delafield", cursive;
+}
+.name span { display: block; }
+.name__last { font-size: .83em; color: var(--rust); }
+.subtitle {
+  margin-top: 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  text-wrap: balance;
+}
+.cv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.8rem;
+  padding: .85rem 2rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--orange);
+}
+.cv-btn:hover { background: var(--sun); }
+.cv-btn__icon { width: 1.125rem; height: 1.125rem; }
+
+@media (max-width: 760px) {
+  body { padding: 4.5rem 4vw 3rem; }
+  .content { flex-direction: column; gap: 2rem; }
+  .portrait { width: clamp(9rem, 27svh, 14rem); padding: 4px; }
+  .portrait img { border-width: 4px; }
+  .name { font-size: min(17vw, 5.5rem); }
+  .subtitle { margin-top: 1rem; }
+  .cv-btn { margin-top: 1.4rem; }
+  .lang-switch { top: .5rem; }
+  .flower--1 { --size: 48vw; left: -16vw; top: -13vw; }
+  .flower--2 { --size: 46vw; right: -17vw; bottom: -15vw; }
+  .flower--3 { --size: 21vw; right: -7vw; top: 20%; }
+  .flower--4 { --size: 23vw; left: -7vw; bottom: 8%; }
+  .flower--5 { display: none; }
+}
+
+@media (max-height: 650px) and (max-width: 760px) {
+  .flower--1 { --size: 36vw; }
+  .flower--2 { --size: 34vw; }
+  .flower--3, .flower--4 { display: none; }
+}
+
+@media (max-height: 540px) and (min-width: 761px) {
+  .portrait { width: min(29vw, 60vh); }
+  .name { font-size: clamp(3.5rem, 8.7vw, max(3.5rem, 18vh)); }
+  .flower--3, .flower--4, .flower--5 { display: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .content { animation: arrive .55s ease-out; }
+  @keyframes arrive {
+    from { opacity: 0; transform: translateY(10px); }
+  }
+}
