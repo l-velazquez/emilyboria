@@ -4,7 +4,9 @@ const scrim = document.querySelector('.nav-scrim');
 const mobile = window.matchMedia('(max-width: 960px)');
 const spanish = document.documentElement.lang.startsWith('es');
 const links = [...menu.querySelectorAll('a')];
-const sections = links.map(link => document.querySelector(link.hash));
+// Contact opens its own page, so only links within the CV have a section.
+const sectionLinks = links.filter(link => link.getAttribute('href').startsWith('#'));
+const sections = sectionLinks.map(link => document.querySelector(link.hash));
 
 document.querySelector('.print').addEventListener('click', () => window.print());
 
@@ -46,8 +48,8 @@ function highlightSection() {
   });
   if (active === previousSection) return;
   previousSection = active;
-  languageLink.hash = links[active]?.hash || '';
-  links.forEach((link, index) => {
+  languageLink.hash = sectionLinks[active]?.hash || '';
+  sectionLinks.forEach((link, index) => {
     if (index === active) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
   });

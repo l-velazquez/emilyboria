@@ -78,6 +78,16 @@ h1 {
 
 .cv-btn:hover { background: var(--berry); text-decoration: none; }
 .cv-btn__icon { width: 1.25rem; }
+.contact-link {
+  display: inline-block;
+  margin-left: 1.25rem;
+  padding: .75rem .25rem;
+  color: var(--berry);
+  font-weight: 600;
+  text-decoration: underline 2px var(--coral);
+  text-underline-offset: .3em;
+}
+.contact-link:hover { text-decoration: underline 2px currentColor; text-underline-offset: .3em; }
 
 .portrait {
   position: relative;

@@ -30,7 +30,7 @@
     if (link.hreflang === 'en') {
       link.search = '?lang=en';
     } else if (url.searchParams.get('lang') === 'en' && saved !== 'en') {
-      document.querySelectorAll('.cv-btn, .nav-logo, a.mark, .links a[href="CV.html"]')
+      document.querySelectorAll('.cv-btn, .nav-logo, a.mark, .links a[href="CV.html"], a[href="contact.html"]')
         .forEach(internal => { internal.search = '?lang=en'; });
     }
     link.addEventListener('click', () => {

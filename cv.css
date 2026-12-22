@@ -51,6 +51,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .nav-links a { display: block; border-left: 2px solid var(--border); padding: .52rem 1.1rem; font-size: .96rem; }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--berry); background: var(--rose); border-color: var(--coral); }
 .nav-links a[aria-current] { font-weight: bold; }
+.nav-links svg { width: 1em; margin-left: .25rem; vertical-align: -.15em; }
 .nav-links a:focus-visible { outline-offset: -2px; }
 .section + .section { border-top: 1px solid var(--border); margin-top: 2.75rem; padding-top: 2.25rem; }
 h2 { font-size: clamp(1.8rem, 2.8vw, 2.3rem); line-height: 1.1; letter-spacing: -.035em; margin-bottom: 1.5rem; text-wrap: balance; }
