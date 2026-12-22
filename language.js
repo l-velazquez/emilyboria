@@ -17,7 +17,9 @@
 
   // Spanish URLs are explicit. The default English routes also serve as entry points.
   if (current === 'en' && preferred === 'es' && url.searchParams.get('lang') !== 'en') {
-    const page = url.pathname.endsWith('/CV.html') ? 'CV.es.html' : 'index.es.html';
+    // GitHub Pages also serves these pages without the .html ending.
+    const name = url.pathname.match(/\/(CV|contact)(\.html)?$/)?.[1] || 'index';
+    const page = `${name}.es.html`;
     location.replace(page + url.search + url.hash);
     return;
   }
@@ -28,7 +30,8 @@
     if (link.hreflang === 'en') {
       link.search = '?lang=en';
     } else if (url.searchParams.get('lang') === 'en' && saved !== 'en') {
-      document.querySelector('.cv-btn, .nav-logo').search = '?lang=en';
+      document.querySelectorAll('.cv-btn, .nav-logo, a.mark, .links a[href="CV.html"]')
+        .forEach(internal => { internal.search = '?lang=en'; });
     }
     link.addEventListener('click', () => {
       try {
