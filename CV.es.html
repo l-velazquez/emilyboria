@@ -91,7 +91,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
 
-  <link rel="stylesheet" href="cv.css">
+  <link rel="stylesheet" href="cv.css?v=2">
   <script defer src="https://stats.lvelazquez.cc/script.js" data-website-id="18956e92-95f6-4817-b282-fd62767377fd"></script>
 </head>
 <body>
@@ -116,7 +116,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
           <path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z"/>
         </svg>
-        Imprimir CV
+        Imprimir / PDF
       </button>
       <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
         <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
@@ -135,10 +135,17 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="hero-inner">
+      <div class="hero-image">
+        <svg class="bloom" viewBox="0 0 113 114" aria-hidden="true"><use href="#flower"/></svg>
+        <span class="portrait-ring">
+          <img src="images/emily-portrait.webp" fetchpriority="high" srcset="images/portrait-480.webp 480w, images/emily-portrait.webp 1024w" sizes="224px" alt="Emily Thaís Boria-Figueroa" width="300" height="300">
+        </span>
+      </div>
       <div class="hero-content">
-        <span class="hero-label">Curriculum vitae</span>
-        <h1>Emily Thaís <span>Boria-Figueroa</span></h1>
-        <p class="hero-subtitle">Investigadora &middot; Académica &middot; Defensora</p>
+        <div class="hero-heading">
+          <h1>Emily Thaís <span>Boria-Figueroa</span></h1>
+          <p class="hero-subtitle">Curriculum vitae</p>
+        </div>
         <p class="hero-description">
           Emily cursa la Maestría en Psicología Social-Comunitaria en la Universidad de Puerto Rico,
           Recinto de Río Piedras. Se graduó summa cum laude de la UPR en Ponce, donde se formó en
@@ -166,13 +173,6 @@
           </div>
         </div>
       </div>
-
-      <div class="hero-image">
-        <svg class="bloom" viewBox="0 0 113 114" aria-hidden="true"><use href="#flower"/></svg>
-        <span class="portrait-ring">
-          <img src="images/emily-portrait.webp" fetchpriority="high" srcset="images/portrait-480.webp 480w, images/emily-portrait.webp 1024w" sizes="(max-width: 760px) 224px, (max-width: 1320px) 30vw, 384px" alt="Emily Thaís Boria-Figueroa" width="300" height="300">
-        </span>
-      </div>
     </div>
   </section>
 
@@ -180,204 +180,115 @@
     <nav class="nav-links" id="nav-menu" aria-label="Secciones del CV">
       <ul>
         <li><a href="#education">Educación</a></li>
-        <li><a href="#awards">Becas</a></li>
-        <li><a href="#skills">Destrezas</a></li>
         <li><a href="#research">Investigación</a></li>
-        <li><a href="#gallery">Galería</a></li>
         <li><a href="#publications">Publicaciones</a></li>
+        <li><a href="#awards">Becas</a></li>
         <li><a href="#work">Trabajo</a></li>
         <li><a href="#leadership">Liderazgo</a></li>
         <li><a href="#workshops">Talleres</a></li>
+        <li><a href="#skills">Destrezas</a></li>
         <li><a href="#certifications">Certificaciones</a></li>
         <li><a href="#contact">Contacto</a></li>
       </ul>
     </nav>
     <div class="entries">
-  <!-- Education Section -->
-  <section id="education" class="section section-alt">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="education" class="section">
         <h2>Educación</h2>
-      </div>
-      <div class="education-list">
-        <div class="education-card">
-          <div class="education-main">
+        <article class="entry">
+          <p class="entry-date">Agosto de 2026 – Presente</p>
+          <div class="entry-body">
             <h3>Maestría en Psicología Social-Comunitaria</h3>
-            <p class="education-institution">Universidad de Puerto Rico, Recinto de Río Piedras</p>
+            <p class="entry-place">Universidad de Puerto Rico, Recinto de Río Piedras</p>
           </div>
-          <div class="education-meta">
-            <strong>Agosto de 2026 – Presente</strong>
-          </div>
-        </div>
-        <div class="education-card">
-          <div class="education-main">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Agosto de 2021 – Junio de 2026</p>
+          <div class="entry-body">
             <h3>Bachillerato en Artes en Ciencias Sociales</h3>
-            <p class="education-institution">Universidad de Puerto Rico en Ponce</p>
-            <p class="education-details">Concentración en Psicología y Salud Mental<br>
-            Énfasis en Consejería en Rehabilitación</p>
+            <p class="entry-place">Universidad de Puerto Rico en Ponce</p>
+            <p>Concentración en Psicología y Salud Mental<br> Énfasis en Consejería en Rehabilitación</p>
+            <p class="entry-note">Promedio: 4.00 · Summa Cum Laude · Miembro del Programa de Estudios de Honor · Becada por mérito académico</p>
           </div>
-          <div class="education-meta">
-            <strong>Agosto de 2021 – Junio de 2026</strong>
-            Promedio: 4.00<br>
-            Summa Cum Laude<br>
-            Miembro del Programa de Estudios de Honor<br>
-            Becada por mérito académico
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        </article>
+      </section>
 
-  <!-- Scholarships & Awards Section -->
-  <section id="awards" class="section">
-    <div class="section-inner">
-      <div class="section-header">
-        <h2>Becas y Reconocimientos</h2>
-      </div>
-      <div class="leadership-grid">
-        <div class="leadership-card">
-          <h4>Beca — 4.ª Escuela de Etnografía, Comunidad y Ambiente</h4>
-          <p class="leadership-role">Mayo 2026</p>
-          <p>Instituto Transdisciplinario de Investigación Acción Social (ITIAS) de la UPR en Humacao, en
-          colaboración con el Instituto de Estudios Regionales de la Universidad de Antioquia en
-          Medellín, Colombia, y Sea Grant Puerto Rico.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Miembro del Programa de Estudios de Honor</h4>
-          <p class="leadership-role">Ago 2023 – Mayo 2026</p>
-          <p>Universidad de Puerto Rico en Ponce.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Beca — 3.er Simposio Internacional “I Sign Up…Against Child Abuse”</h4>
-          <p class="leadership-role">Mayo 2023</p>
-          <p>Familias CAPACES Inc., Puerto Rico.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Cuadro de Honor</h4>
-          <p class="leadership-role">Abril 2025 · Marzo 2024 · Mayo 2023</p>
-          <p>Universidad de Puerto Rico en Ponce.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Beca por Mérito Académico</h4>
-          <p class="leadership-role">Ago 2022 – Mayo 2026</p>
-          <p>Universidad de Puerto Rico en Ponce.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="section section-alt">
-    <div class="section-inner">
-      <div class="section-header">
-        <h2>Destrezas y Competencias</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h4>Métodos de Investigación</h4>
-          <p>Experiencia en entrevistas semiestructuradas, trabajo de campo etnográfico,
-          investigación de archivo, revisiones de literatura y diseño de instrumentos de recopilación de datos.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Análisis de Datos</h4>
-          <p>Dominio de SPSS para análisis estadístico. Destreza en la elaboración de bibliografías
-          anotadas y en la síntesis de hallazgos de investigación.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Comunicación</h4>
-          <p>Sólidas destrezas de comunicación oral y escrita en español e inglés,
-          con experiencia en redacción y edición académica.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Lenguaje de Señas</h4>
-          <p>Dominio básico del lenguaje de señas puertorriqueño. Miembro activa y expresidenta
-          de la Asociación de Estudiantes Universitarios Pro-Sordos.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Docencia</h4>
-          <p>Experiencia como asistente de cátedra y <em>fellow</em> docente apoyando el aprendizaje
-          estudiantil en diseño de investigación, metodología y análisis de datos.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Vinculación Comunitaria</h4>
-          <p>Experiencia en investigación acción participativa e iniciativas de base comunitaria.
-          Facilitadora de programas de mentoría estudiantil.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Herramientas Técnicas</h4>
-          <p>Microsoft 365, Canva y SPSS.</p>
-        </div>
-        <div class="skill-card">
-          <h4>Gestión de Proyectos y Trabajo en Equipo</h4>
-          <p>Organiza las prioridades académicas y laborales, colabora en equipos multidisciplinarios y se adapta con rapidez a los cambios.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Research Section -->
-  <section id="research" class="section">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="research" class="section">
         <h2>Experiencia en Investigación y Docencia</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">Verano 2025</div>
-          <div class="timeline-content">
+        <article class="entry">
+          <p class="entry-date">Verano 2025</p>
+          <div class="entry-body">
             <h3>UMD BSOS Summer Research Initiative</h3>
-            <p class="timeline-location">Universidad de Maryland, College Park</p>
-            <p class="timeline-title">Título de investigación: <em>The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</em> — Mentores: Dra. Barnet Pavao-Zuckerman, Lae’l Hughes y Doug McEralth</p>
+            <p class="entry-place">Universidad de Maryland, College Park</p>
+            <p class="entry-title">Título de investigación: <em>The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</em></p>
+            <p class="entry-note">Mentores: Dra. Barnet Pavao-Zuckerman, Lae’l Hughes y Doug McEralth</p>
             <ul>
               <li>Realicé investigación cualitativa bajo la guía de la facultad</li>
               <li>Participé en conferencias de desarrollo profesional y preparación para estudios graduados</li>
               <li>Presenté un cartel de investigación en el simposio</li>
             </ul>
+            <div class="photos">
+              <figure>
+                <img src="images/umd-poster.webp" alt="Emily frente a su cartel de investigación sobre la familia Beckett" width="640" height="854" loading="lazy" decoding="async">
+                <figcaption>Presentación del cartel</figcaption>
+              </figure>
+              <figure>
+                <img src="images/umd-cohort.webp" alt="Emily con un grupo de estudiantes con ropa formal en las escaleras de un edificio de ladrillo" width="640" height="854" loading="lazy" decoding="async">
+                <figcaption>Grupo de investigación de verano</figcaption>
+              </figure>
+              <figure>
+                <img src="images/umd-campus.webp" alt="Emily sentada bajo el letrero de bienvenida de la Universidad de Maryland" width="640" height="854" loading="lazy" decoding="async">
+                <figcaption>En la Universidad de Maryland</figcaption>
+              </figure>
+            </div>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Primavera 2025</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Primavera 2025</p>
+          <div class="entry-body">
             <h3>Investigación de Base Comunitaria</h3>
-            <p class="timeline-location">Universidad de Puerto Rico en Ponce y UPR-Mayagüez</p>
-            <p class="timeline-title">Proyecto IAP: Comunidad Arenas, Guánica, Puerto Rico — Mentora: Dra. Luisa Seijo</p>
+            <p class="entry-place">Universidad de Puerto Rico en Ponce y UPR Mayagüez</p>
+            <p class="entry-title">Proyecto IAP: Comunidad Arenas, Guánica, Puerto Rico</p>
+            <p class="entry-note">Mentora: Dra. Luisa Seijo</p>
             <ul>
               <li>Realicé una iniciativa de Investigación Acción Participativa (IAP)</li>
               <li>Utilicé la observación participante etnográfica</li>
               <li>Diseñé de forma colaborativa un plan de resiliencia comunitaria junto a los residentes</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Ene 2025 – Mayo 2025</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ene 2025 – Mayo 2025</p>
+          <div class="entry-body">
             <h3>Fellow Docente Subgraduada</h3>
-            <p class="timeline-location">UPR Ponce, MIT y Diné College</p>
-            <p class="timeline-title">Curso: <em>Design for Environmental Issues</em> — Profesores: Dr. Miguel Torres, Dr. Geoffrey Vega y Dr. Ari Epstein</p>
+            <p class="entry-place">UPR Ponce, MIT y Diné College</p>
+            <p class="entry-title">Curso: <em>Design for Environmental Issues</em></p>
+            <p class="entry-note">Profesores: Dr. Miguel Torres, Dr. Geoffrey Vega y Dr. Ari Epstein</p>
             <ul>
               <li>Asistente de cátedra del curso del MIT “Design for Environmental Issues”</li>
               <li>Dirigí un grupo de estudiantes de las tres instituciones y comuniqué sus inquietudes al profesorado</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Otoño 2024</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Otoño 2024</p>
+          <div class="entry-body">
             <h3>Asistente de Cátedra</h3>
-            <p class="timeline-location">Universidad de Puerto Rico en Ponce</p>
-            <p class="timeline-title">Curso: Métodos de Investigación en Ciencias Sociales — Profesora: Dra. Marisel Sepúlveda Santiago</p>
+            <p class="entry-place">Universidad de Puerto Rico en Ponce</p>
+            <p class="entry-title">Curso: Métodos de Investigación en Ciencias Sociales</p>
+            <p class="entry-note">Profesora: Dra. Marisel Sepúlveda Santiago</p>
             <ul>
               <li>Apoyé el aprendizaje estudiantil en diseño de investigación, metodología y análisis de datos</li>
               <li>Asistí a estudiantes en la preparación de propuestas de investigación</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Feb 2024 – Jun 2026</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Feb 2024 – Jun 2026</p>
+          <div class="entry-body">
             <h3>Asistente de Investigación</h3>
-            <p class="timeline-location">Centro de Investigación para el Desarrollo Social (CIDeS), UPR Ponce y Sea Grant Puerto Rico</p>
-            <p class="timeline-title">Título de investigación: Etnotaxonomía de las Comunidades Pesqueras de Puerto Rico — IP: Miguel H. Del Pozo Santos</p>
+            <p class="entry-place">Centro de Investigación para el Desarrollo Social (CIDeS), UPR Ponce y Sea Grant Puerto Rico</p>
+            <p class="entry-title">Título de investigación: Etnotaxonomía de las Comunidades Pesqueras de Puerto Rico</p>
+            <p class="entry-note">IP: Miguel H. Del Pozo Santos</p>
             <ul>
               <li>Recopilé y analicé datos de investigación y realicé tareas administrativas</li>
               <li>Realicé entrevistas semiestructuradas y tomé notas de campo etnográficas</li>
@@ -386,119 +297,137 @@
               <li>Presenté en el XVI Congreso Estudiantil de Investigación y Creación</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Primavera 2024</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Primavera 2024</p>
+          <div class="entry-body">
             <h3>Investigación Independiente</h3>
-            <p class="timeline-location">Universidad de Puerto Rico en Ponce</p>
-            <p class="timeline-title">Título de investigación: Actitudes de Estudiantes Universitarios hacia el Uso de Medicamentos para el TDAH como Mejora Cognitiva y del Desempeño Académico — Mentores: Dra. Marisel Sepúlveda Santiago y Dr. Miguel H. Del Pozo Santos</p>
+            <p class="entry-place">Universidad de Puerto Rico en Ponce</p>
+            <p class="entry-title">Título de investigación: Actitudes de Estudiantes Universitarios hacia el Uso de Medicamentos para el TDAH como Mejora Cognitiva y del Desempeño Académico</p>
+            <p class="entry-note">Mentores: Dra. Marisel Sepúlveda Santiago y Dr. Miguel H. Del Pozo Santos</p>
             <ul>
               <li>Construí, validé y administré instrumentos de investigación</li>
               <li>Presenté en el XVI Congreso Estudiantil de Investigación y Creación y en el 6.º Simposio de Investigación, Labor Creativa y Servicio Comunitario</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Otoño 2023</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Otoño 2023</p>
+          <div class="entry-body">
             <h3>Propuesta de Investigación</h3>
-            <p class="timeline-location">Universidad de Puerto Rico en Ponce</p>
-            <p class="timeline-title">Título de investigación: Actitudes y Conocimientos de Adolescentes Puertorriqueños hacia la Menstruación — Mentora: Dra. Marisel Sepúlveda Santiago</p>
+            <p class="entry-place">Universidad de Puerto Rico en Ponce</p>
+            <p class="entry-title">Título de investigación: Actitudes y Conocimientos de Adolescentes Puertorriqueños hacia la Menstruación</p>
+            <p class="entry-note">Mentora: Dra. Marisel Sepúlveda Santiago</p>
             <ul>
               <li>Realicé la revisión de literatura y construí instrumentos de recopilación de datos</li>
               <li>Defendí la propuesta de investigación</li>
             </ul>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        </article>
+      </section>
 
-  <!-- Gallery Section -->
-  <section id="gallery" class="section section-alt">
-    <div class="section-inner">
-      <div class="section-header">
-        <h2>Galería de Investigación</h2>
-      </div>
-      <div class="gallery">
-        <div class="gallery-item">
-          <img src="images/collage.webp" srcset="images/collage-960.webp 960w, images/collage-1600.webp 1600w, images/collage.webp 3840w" sizes="(max-width: 960px) 90vw, 784px" alt="Universidad de Maryland, verano 2025" width="3840" height="2160" decoding="async">
-          <div class="gallery-caption">Universidad de Maryland, verano 2025</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Publications Section -->
-  <section id="publications" class="section">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="publications" class="section">
         <h2>Publicaciones y Presentaciones</h2>
-      </div>
-      <div class="publications-list">
-        <div class="publication-item">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong> (mayo 2026). The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</p>
-          <p class="publication-meta">XVIII Congreso Estudiantil de Investigación y Creación, Ponce, Puerto Rico <span class="publication-type">Oral</span></p>
-        </div>
-        <div class="publication-item poster">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong> (julio 2025). The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</p>
-          <p class="publication-meta">Universidad de Maryland, College Park <span class="publication-type">Cartel</span></p>
-          <div class="publication-links">
-            <a href="https://doi.org/10.13016/n7br-bwmb">Ver cartel</a>
-          </div>
-        </div>
-        <div class="publication-item article">
-          <p class="publication-title">Sánchez-Peraza, L., <strong>Boria-Figueroa, E.</strong>, &amp; Rodríguez-Aviles, E. (junio 2025). Metacognitive Tools for the Assessment of Student Learning</p>
-          <p class="publication-meta">Revista Estudiantil HIGEA, 4(1), 55-176 <span class="publication-type">Artículo</span></p>
-          <div class="publication-links">
-            <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=64">Leer artículo (PDF)</a>
-            <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=67">Álbum Reflexivo (PDF)</a>
-          </div>
-        </div>
-        <div class="publication-item article">
-          <p class="publication-title">Rodríguez-Aviles, E., Maldonado-Colón, A., García-Torres, T., García-Negrón, C., <strong>Boria-Figueroa, E.</strong>, &amp; López-Torres, E. (junio 2025). Experiences About the Symposium "I Sign Up…Against Child Abuse"</p>
-          <p class="publication-meta">Revista Estudiantil HIGEA, 4(1), 52-53 <span class="publication-type">Artículo</span></p>
-          <div class="publication-links">
-            <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=61">Leer artículo (PDF)</a>
-          </div>
-        </div>
-        <div class="publication-item">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong>, Calzada, A., &amp; Martinez, J. (mayo 2025). Participatory Action Research Project (PAR): Arenas Community in Guánica, Puerto Rico</p>
-          <p class="publication-meta">Universidad de Puerto Rico en Ponce <span class="publication-type">Oral</span></p>
-        </div>
-        <div class="publication-item">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong>, Irizarry, R., Santiago, L., &amp; Sépúlveda-Santiago, M. (abril 2025). Attitudes Toward the Use of Medication for Attention Deficit Hyperactivity Disorder (ADHD) to Improve Cognitive and Academic Performance</p>
-          <p class="publication-meta">6.º Simposio de Investigación, Creatividad y Servicio Comunitario, Humacao <span class="publication-type">Oral</span></p>
-        </div>
-        <div class="publication-item">
-          <p class="publication-title">Rodríguez-Avilés, E., <strong>Boria-Figueroa, E.</strong>, &amp; Rivera-Arroyo, J. (noviembre 2024). Let's Talk Without Shame (Child Sexual Education)</p>
-          <p class="publication-meta">Universidad de Puerto Rico en Ponce <span class="publication-type">Oral</span></p>
-        </div>
-        <div class="publication-item">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong>, Ríos-Quevedo, M., &amp; Del Pozo, M. (mayo 2024). Ethnotaxonomy of Fishing Communities in Puerto Rico</p>
-          <p class="publication-meta">XVI Congreso Estudiantil de Investigación y Creación, Ponce <span class="publication-type">Oral</span></p>
-        </div>
-        <div class="publication-item">
-          <p class="publication-title"><strong>Boria-Figueroa, E.</strong>, Irizarry, R., Santiago, L., &amp; Sépúlveda-Santiago, M. (mayo 2024). Attitudes Toward the Use of Medication for Attention Deficit Hyperactivity Disorder (ADHD) to Improve Cognitive and Academic Performance</p>
-          <p class="publication-meta">XVI Congreso Estudiantil de Investigación y Creación, Ponce, Puerto Rico <span class="publication-type">Oral</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <h3 class="group-title">Artículos</h3>
+        <ul class="publications">
+          <li>
+            <p>Sánchez-Peraza, L., <strong>Boria-Figueroa, E.</strong>, &amp; Rodríguez-Aviles, E. (junio 2025). Metacognitive Tools for the Assessment of Student Learning</p>
+            <p class="entry-note">Revista Estudiantil HIGEA, 4(1), 55-176</p>
+            <p class="publication-links">
+              <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=64">Leer artículo (PDF)</a>
+              <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=67">Álbum Reflexivo (PDF)</a>
+            </p>
+          </li>
+          <li>
+            <p>Rodríguez-Aviles, E., Maldonado-Colón, A., García-Torres, T., García-Negrón, C., <strong>Boria-Figueroa, E.</strong>, &amp; López-Torres, E. (junio 2025). Experiences About the Symposium "I Sign Up…Against Child Abuse"</p>
+            <p class="entry-note">Revista Estudiantil HIGEA, 4(1), 52-53</p>
+            <p class="publication-links">
+              <a href="https://www.uprp.edu/wp-content/uploads/sites/11/2025/07/revista-estudiantil-higea-41-fff4-junio-2025.pdf#page=61">Leer artículo (PDF)</a>
+            </p>
+          </li>
+        </ul>
+        <h3 class="group-title">Presentaciones</h3>
+        <ul class="publications">
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong> (mayo 2026). The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</p>
+            <p class="entry-note">XVIII Congreso Estudiantil de Investigación y Creación, Ponce, Puerto Rico · Oral</p>
+          </li>
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong> (julio 2025). The Beckett Family and the Re-Signification of Widowhood Post-Emancipation</p>
+            <p class="entry-note">Universidad de Maryland, College Park · Cartel</p>
+            <p class="publication-links">
+              <a href="https://doi.org/10.13016/n7br-bwmb">Ver cartel</a>
+            </p>
+          </li>
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong>, Calzada, A., &amp; Martinez, J. (mayo 2025). Participatory Action Research Project (PAR): Arenas Community in Guánica, Puerto Rico</p>
+            <p class="entry-note">Universidad de Puerto Rico en Ponce · Oral</p>
+          </li>
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong>, Irizarry, R., Santiago, L., &amp; Sepúlveda-Santiago, M. (abril 2025). Attitudes Toward the Use of Medication for Attention Deficit Hyperactivity Disorder (ADHD) to Improve Cognitive and Academic Performance</p>
+            <p class="entry-note">6.º Simposio de Investigación, Creatividad y Servicio Comunitario, Humacao · Oral</p>
+          </li>
+          <li>
+            <p>Rodríguez-Avilés, E., <strong>Boria-Figueroa, E.</strong>, &amp; Rivera-Arroyo, J. (noviembre 2024). Let's Talk Without Shame (Child Sexual Education)</p>
+            <p class="entry-note">Universidad de Puerto Rico en Ponce · Oral</p>
+          </li>
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong>, Ríos-Quevedo, M., &amp; Del Pozo, M. (mayo 2024). Ethnotaxonomy of Fishing Communities in Puerto Rico</p>
+            <p class="entry-note">XVI Congreso Estudiantil de Investigación y Creación, Ponce · Oral</p>
+          </li>
+          <li>
+            <p><strong>Boria-Figueroa, E.</strong>, Irizarry, R., Santiago, L., &amp; Sepúlveda-Santiago, M. (mayo 2024). Attitudes Toward the Use of Medication for Attention Deficit Hyperactivity Disorder (ADHD) to Improve Cognitive and Academic Performance</p>
+            <p class="entry-note">XVI Congreso Estudiantil de Investigación y Creación, Ponce, Puerto Rico · Oral</p>
+          </li>
+        </ul>
+      </section>
 
-  <!-- Work Experience Section -->
-  <section id="work" class="section section-alt">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="awards" class="section">
+        <h2>Becas y Reconocimientos</h2>
+        <article class="entry">
+          <p class="entry-date">Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Beca — 4.ª Escuela de Etnografía, Comunidad y Ambiente</h3>
+            <p>Instituto Transdisciplinario de Investigación Acción Social (ITIAS) de la UPR en Humacao, en colaboración con el Instituto de Estudios Regionales de la Universidad de Antioquia en Medellín, Colombia, y Sea Grant Puerto Rico.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ago 2023 – Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Miembro del Programa de Estudios de Honor</h3>
+            <p>Universidad de Puerto Rico en Ponce.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Mayo 2023</p>
+          <div class="entry-body">
+            <h3>Beca — 3.er Simposio Internacional “I Sign Up…Against Child Abuse”</h3>
+            <p>Familias CAPACES Inc., Puerto Rico.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Abril 2025 · Marzo 2024 · Mayo 2023</p>
+          <div class="entry-body">
+            <h3>Cuadro de Honor</h3>
+            <p>Universidad de Puerto Rico en Ponce.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ago 2022 – Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Beca por Mérito Académico</h3>
+            <p>Universidad de Puerto Rico en Ponce.</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="work" class="section">
         <h2>Experiencia Laboral</h2>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-date">Ene 2026 – Mayo 2026</div>
-          <div class="timeline-content">
+        <article class="entry">
+          <p class="entry-date">Ene 2026 – Mayo 2026</p>
+          <div class="entry-body">
             <h3>Práctica en Consejería en Rehabilitación</h3>
-            <p class="timeline-location">Vocational &amp; Transition Services, PSC</p>
+            <p class="entry-place">Vocational &amp; Transition Services, PSC</p>
             <ul>
               <li>Manejé tareas administrativas y administré evaluaciones de intereses vocacionales, incluyendo el Career Decision-Making System-Revised (CDM-R)</li>
               <li>Desarrollé actividades adaptadas para estudiantes con discapacidades</li>
@@ -506,165 +435,188 @@
               <li>Completé 100 horas de práctica</li>
             </ul>
           </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-date">Sept 2023 – Ene 2024</div>
-          <div class="timeline-content">
+        </article>
+        <article class="entry">
+          <p class="entry-date">Sept 2023 – Ene 2024</p>
+          <div class="entry-body">
             <h3>Estudio y Trabajo</h3>
-            <p class="timeline-location">Departamento de Ciencias Sociales, Universidad de Puerto Rico en Ponce</p>
+            <p class="entry-place">Departamento de Ciencias Sociales, Universidad de Puerto Rico en Ponce</p>
             <ul>
               <li>Manejé tareas administrativas y distribuí documentos</li>
               <li>Recibí visitantes y atendí llamadas telefónicas</li>
             </ul>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
+        </article>
+      </section>
 
-  <!-- Leadership Section -->
-  <section id="leadership" class="section">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="leadership" class="section">
         <h2>Liderazgo Estudiantil y Servicio</h2>
-      </div>
-      <div class="leadership-grid">
-        <div class="leadership-card">
-          <h4>Asociación de Estudiantes del Programa de Estudios de Honor</h4>
-          <p class="leadership-role">Presidenta · Mayo 2025 – Mayo 2026</p>
-          <p>Representante de cuarto año (ago 2024 – mayo 2025). Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Asociación de Estudiantes Universitarios Pro-Sordos</h4>
-          <p class="leadership-role">Presidenta · Mayo 2024 – Mayo 2025</p>
-          <p>Vocal (nov 2023 – mayo 2024). Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Consejo General de Estudiantes, UPR Ponce</h4>
-          <p class="leadership-role">Jun 2023 – Jun 2026</p>
-          <p>Representante alterna ante la Junta Universitaria de la Universidad de Puerto Rico (jun 2025 – jun 2026) ·
-          Secretaria de actas (jun 2025 – jun 2026) · Secretaria ejecutiva (ago 2023 – jun 2024) ·
-          Representante de Ciencias Sociales (jun 2023 – jun 2024) · Coordinadora del Comité de
-          Comedores Comunitarios (ago 2024 – jun 2026).</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Asociación de Estudiantes de Psicología</h4>
-          <p class="leadership-role">Coordinadora de Salud Mental · Ago 2024 – Mayo 2025</p>
-          <p>Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Comité Editorial – Revista Estudiantil HIGEA</h4>
-          <p class="leadership-role">Miembro del comité · Feb 2024 – Mayo 2026</p>
-          <p>Departamento de Ciencias Sociales, UPR Ponce. Ofrecí seminarios de redacción académica a la
-          comunidad estudiantil.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Programa de Mentoría UPRP</h4>
-          <p class="leadership-role">Mentora par · Ago 2023 – Jun 2026</p>
-          <p>Facilité la transición de estudiantes de nuevo ingreso a la vida universitaria.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Asociación Estudiantil Derribando Barreras</h4>
-          <p class="leadership-role">Miembro activa · Ago 2024 – Mayo 2026</p>
-          <p>Universidad de Puerto Rico en Ponce.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <article class="entry">
+          <p class="entry-date">Mayo 2025 – Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Asociación de Estudiantes del Programa de Estudios de Honor</h3>
+            <p><span class="entry-role">Presidenta.</span> Representante de cuarto año (ago 2024 – mayo 2025). Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Mayo 2024 – Mayo 2025</p>
+          <div class="entry-body">
+            <h3>Asociación de Estudiantes Universitarios Pro-Sordos</h3>
+            <p><span class="entry-role">Presidenta.</span> Vocal (nov 2023 – mayo 2024). Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Jun 2023 – Jun 2026</p>
+          <div class="entry-body">
+            <h3>Consejo General de Estudiantes, UPR Ponce</h3>
+            <p>Representante alterna ante la Junta Universitaria de la Universidad de Puerto Rico (jun 2025 – jun 2026) · Secretaria de actas (jun 2025 – jun 2026) · Secretaria ejecutiva (ago 2023 – jun 2024) · Representante de Ciencias Sociales (jun 2023 – jun 2024) · Coordinadora del Comité de Comedores Comunitarios (ago 2024 – jun 2026).</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ago 2024 – Mayo 2025</p>
+          <div class="entry-body">
+            <h3>Asociación de Estudiantes de Psicología</h3>
+            <p><span class="entry-role">Coordinadora de Salud Mental.</span> Miembro activa desde agosto de 2023 hasta mayo de 2026.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Feb 2024 – Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Comité Editorial – Revista Estudiantil HIGEA</h3>
+            <p><span class="entry-role">Miembro del comité.</span> Departamento de Ciencias Sociales, UPR Ponce. Ofrecí seminarios de redacción académica a la comunidad estudiantil.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ago 2023 – Jun 2026</p>
+          <div class="entry-body">
+            <h3>Programa de Mentoría UPRP</h3>
+            <p><span class="entry-role">Mentora par.</span> Facilité la transición de estudiantes de nuevo ingreso a la vida universitaria.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Ago 2024 – Mayo 2026</p>
+          <div class="entry-body">
+            <h3>Asociación Estudiantil Derribando Barreras</h3>
+            <p><span class="entry-role">Miembro activa.</span> Universidad de Puerto Rico en Ponce.</p>
+          </div>
+        </article>
+      </section>
 
-  <!-- Workshops Section -->
-  <section id="workshops" class="section section-alt">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="workshops" class="section">
         <h2>Talleres Ofrecidos</h2>
-      </div>
-      <div class="leadership-grid">
-        <div class="leadership-card">
-          <h4>Uso del Lenguaje de Señas para Transmitir el Mensaje Preventivo “Si Bebes, Pasa las Llaves”</h4>
-          <p class="leadership-role">Copresentadora · Dic 2024</p>
-          <p>UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y Fiesta IX.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Redacción de Propuestas en Estilo APA</h4>
-          <p class="leadership-role">Copresentadora · Oct 2024</p>
-          <p>UPR Ponce. Coordinado por la Dra. Marisel Sepúlveda.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>McDonald’s en Lenguaje de Señas</h4>
-          <p class="leadership-role">Copresentadora · Oct 2024</p>
-          <p>McDonald’s en Yauco. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y la
-          administración de McDonald’s Yauco.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Psicología en Señas</h4>
-          <p class="leadership-role">Copresentadora · Sept 2024</p>
-          <p>UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y la Asociación
-          de Estudiantes de Psicología.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Derechos de la Comunidad Sorda</h4>
-          <p class="leadership-role">Copresentadora · Sept 2024</p>
-          <p>UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos, la Pre-Law
-          Society UPRP y Amnistía Internacional Puerto Rico.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>La Comunidad Sorda</h4>
-          <p class="leadership-role">Presentadora · Sept 2024</p>
-          <p>UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos.</p>
-        </div>
-        <div class="leadership-card">
-          <h4>Talleres de Redacción Científica – Revista Estudiantil HIGEA</h4>
-          <p class="leadership-role">Cotallerista · Marzo 2024</p>
-          <p>Departamento de Ciencias Sociales, UPR Ponce. Coordinado por el Dr. Luis R. Sánchez Peraza.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <article class="entry">
+          <p class="entry-date">Dic 2024</p>
+          <div class="entry-body">
+            <h3>Uso del Lenguaje de Señas para Transmitir el Mensaje Preventivo “Si Bebes, Pasa las Llaves”</h3>
+            <p><span class="entry-role">Copresentadora.</span> UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y Fiesta IX.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Oct 2024</p>
+          <div class="entry-body">
+            <h3>Redacción de Propuestas en Estilo APA</h3>
+            <p><span class="entry-role">Copresentadora.</span> UPR Ponce. Coordinado por la Dra. Marisel Sepúlveda.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Oct 2024</p>
+          <div class="entry-body">
+            <h3>McDonald’s en Lenguaje de Señas</h3>
+            <p><span class="entry-role">Copresentadora.</span> McDonald’s en Yauco. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y la administración de McDonald’s Yauco.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Sept 2024</p>
+          <div class="entry-body">
+            <h3>Psicología en Señas</h3>
+            <p><span class="entry-role">Copresentadora.</span> UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos y la Asociación de Estudiantes de Psicología.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Sept 2024</p>
+          <div class="entry-body">
+            <h3>Derechos de la Comunidad Sorda</h3>
+            <p><span class="entry-role">Copresentadora.</span> UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos, la Pre-Law Society UPRP y Amnistía Internacional Puerto Rico.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Sept 2024</p>
+          <div class="entry-body">
+            <h3>La Comunidad Sorda</h3>
+            <p><span class="entry-role">Presentadora.</span> UPR Ponce. Coordinado por la Asociación de Estudiantes Universitarios Pro-Sordos.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Marzo 2024</p>
+          <div class="entry-body">
+            <h3>Talleres de Redacción Científica – Revista Estudiantil HIGEA</h3>
+            <p><span class="entry-role">Cotallerista.</span> Departamento de Ciencias Sociales, UPR Ponce. Coordinado por el Dr. Luis R. Sánchez Peraza.</p>
+          </div>
+        </article>
+      </section>
 
-  <!-- Certifications Section -->
-  <section id="certifications" class="section">
-    <div class="section-inner">
-      <div class="section-header">
+      <section id="skills" class="section">
+        <h2>Destrezas y Competencias</h2>
+        <dl class="skills">
+          <div class="entry">
+            <dt>Métodos de Investigación</dt>
+            <dd>Entrevistas semiestructuradas, trabajo de campo etnográfico, investigación de archivo, revisiones de literatura y diseño de instrumentos de recopilación de datos.</dd>
+          </div>
+          <div class="entry">
+            <dt>Análisis de Datos</dt>
+            <dd>Análisis estadístico en SPSS, bibliografías anotadas y síntesis de hallazgos de investigación.</dd>
+          </div>
+          <div class="entry">
+            <dt>Comunicación</dt>
+            <dd>Español e inglés, oral y escrito, con experiencia en redacción y edición académica.</dd>
+          </div>
+          <div class="entry">
+            <dt>Lenguaje de Señas</dt>
+            <dd>Dominio básico del lenguaje de señas puertorriqueño.</dd>
+          </div>
+          <div class="entry">
+            <dt>Docencia</dt>
+            <dd>Apoyo al aprendizaje estudiantil en diseño de investigación, metodología y análisis de datos.</dd>
+          </div>
+          <div class="entry">
+            <dt>Vinculación Comunitaria</dt>
+            <dd>Investigación acción participativa, iniciativas de base comunitaria y mentoría estudiantil.</dd>
+          </div>
+          <div class="entry">
+            <dt>Herramientas Técnicas</dt>
+            <dd>Microsoft 365, Canva y SPSS.</dd>
+          </div>
+          <div class="entry">
+            <dt>Gestión de Proyectos y Trabajo en Equipo</dt>
+            <dd>Organización de prioridades académicas y laborales, y trabajo en equipos multidisciplinarios.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="certifications" class="section">
         <h2>Certificaciones</h2>
-      </div>
-      <div class="certs-list">
-        <div class="cert-item">
-          <div class="cert-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
-            </svg>
+        <article class="entry">
+          <p class="entry-date">Mayo 2025 – Mayo 2028</p>
+          <div class="entry-body">
+            <h3>Social-Behavioral-Educational (SBE) Comprehensive</h3>
+            <p>CITI Program</p>
           </div>
-          <div class="cert-info">
-            <h4>Social-Behavioral-Educational (SBE) Comprehensive</h4>
-            <span>CITI Program · Mayo 2025 – Mayo 2028</span>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Mayo 2025 – Mayo 2028</p>
+          <div class="entry-body">
+            <h3>Social and Behavioral Responsible Conduct of Research</h3>
+            <p>CITI Program</p>
           </div>
-        </div>
-        <div class="cert-item">
-          <div class="cert-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
-            </svg>
+        </article>
+        <article class="entry">
+          <p class="entry-date">Sept 2023 – Mayo 2028</p>
+          <div class="entry-body">
+            <h3>Social and Behavioral Research Basic/Refresher</h3>
+            <p>CITI Program</p>
           </div>
-          <div class="cert-info">
-            <h4>Social and Behavioral Responsible Conduct of Research</h4>
-            <span>CITI Program · Mayo 2025 – Mayo 2028</span>
-          </div>
-        </div>
-        <div class="cert-item">
-          <div class="cert-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
-            </svg>
-          </div>
-          <div class="cert-info">
-            <h4>Social and Behavioral Research Basic/Refresher</h4>
-            <span>CITI Program · Sept 2023 – Mayo 2028</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+        </article>
+      </section>
     </div>
   </div>
   </main>
@@ -674,7 +626,7 @@
     <!-- Decorative flower -->
     <svg class="footer-flower" viewBox="0 0 113 114" aria-hidden="true"><use href="#flower"/></svg>
 
-    <h3>Contáctame</h3>
+    <h2>Contáctame</h2>
     <p>Abierta a colaboraciones de investigación</p>
     <div class="footer-contact">
       <a href="mailto:emily.boria@upr.edu"><span class="footer-contact-tag">Académico</span>emily.boria@upr.edu</a>
