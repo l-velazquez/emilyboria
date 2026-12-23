@@ -25,7 +25,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 .nav-lang { font-size: .875rem; letter-spacing: .05em; color: var(--muted); }
 .nav-lang [aria-current] { font-weight: bold; color: var(--wine); }
 .nav-lang a:hover { text-decoration: underline; }
-.print { padding: .6rem 1.25rem; border-radius: 2rem; background: var(--wine); color: white; font-size: .9rem; font-weight: 600; }
+.print { padding: .6rem 1.25rem; border-radius: .5rem; background: var(--wine); color: white; font-size: .9rem; font-weight: 600; }
 .print:hover { background: var(--berry); }
 .print svg { width: 18px; }
 .nav-toggle, .nav-scrim { display: none; }

@@ -9,11 +9,11 @@
   padding: 0 0 2rem;
   text-align: center;
 }
-.card .portrait { width: 132px; margin: 0 auto; }
-.card h1 { margin-top: 1.5rem; font-size: clamp(2rem, 9vw, 2.6rem); line-height: 1.05; letter-spacing: -.04em; }
+.card .portrait { width: 116px; margin: 0 auto; }
+.card h1 { margin-top: 1.25rem; font-size: clamp(2rem, 9vw, 2.6rem); line-height: 1.05; letter-spacing: -.04em; }
 .card .role { margin: .6rem auto 0; max-width: 36ch; color: #5f444e; text-wrap: balance; }
 
-.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.5rem 0 .75rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.25rem 0 .75rem; }
 .action {
   display: inline-flex;
   flex: 1 1 auto;
@@ -22,7 +22,7 @@
   gap: .5rem;
   padding: .85rem .65rem;
   border: 1.5px solid var(--wine);
-  border-radius: 3rem;
+  border-radius: .5rem;
   background: var(--wine);
   color: white;
   font: 600 1rem/1.4 "Helvetica Neue", Arial, sans-serif;
@@ -42,20 +42,25 @@
   margin: auto;
   padding: 1.75rem;
   border: 0;
-  border-radius: 1.5rem;
+  border-radius: .75rem;
   background: white;
   color: var(--wine);
   text-align: center;
 }
 .qr::backdrop { background: #571c37d9; }
-.qr img { display: block; width: 100%; height: auto; margin: .25rem 0; }
+/* The image includes its own white margin, which scanners need. */
+.qr img { display: block; width: calc(100% + 2rem); height: auto; margin: 0 -1rem; }
+.qr p { text-wrap: balance; }
 .qr-name { font: 1.6rem/1.1 Georgia, "Times New Roman", serif; letter-spacing: -.03em; }
 .qr-url { margin-bottom: 1.25rem; font-weight: 600; }
 .qr .action { width: 100%; }
 
 .links { list-style: none; padding: 0; text-align: left; }
 .links li + li { border-top: 1px solid var(--line); }
+.links li { display: flex; align-items: center; gap: .75rem; }
 .links a {
+  flex: 1;
+  min-width: 0;
   display: grid;
   grid-template-columns: 1.5rem minmax(0, 1fr) 1.1rem;
   align-items: center;
@@ -63,6 +68,7 @@
   min-height: 4rem;
   padding: .6rem .25rem;
 }
+.links a[href^="mailto:"] { grid-template-columns: 1.5rem minmax(0, 1fr); }
 .links a:hover { text-decoration: none; }
 .links a:hover strong { text-decoration: underline 2px var(--coral); text-underline-offset: .25em; }
 .links strong { display: block; font: normal 1.2rem/1.3 Georgia, "Times New Roman", serif; }
@@ -73,6 +79,53 @@
 .links svg { color: var(--berry); }
 .links svg:last-child { width: 1.1rem; stroke-width: 2; color: var(--coral); }
 
+.copy {
+  flex: none;
+  min-width: 5.25rem;
+  min-height: 2.75rem;
+  padding: .4rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: transparent;
+  color: var(--berry);
+  font: 600 .9rem/1.3 "Helvetica Neue", Arial, sans-serif;
+  cursor: pointer;
+}
+.copy[hidden] { display: none; }
+.copy:hover { border-color: currentColor; }
+.copy:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.copy.done { border-color: var(--wine); background: var(--wine); color: white; }
+.copy-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 @media (max-width: 760px) {
   .card { padding-bottom: 1.5rem; }
+}
+
+/* Keep both buttons on one row on phones, including the longer Spanish labels. */
+@media (max-width: 430px) {
+  .actions { gap: .5rem; }
+  .action { gap: .4rem; padding-inline: .5rem; font-size: .9375rem; }
+  .actions .action svg { width: 1.15rem; }
+}
+
+@media (max-width: 350px) {
+  .links li { gap: .25rem; }
+  .links a { gap: .6rem; }
+  .copy { min-width: 4.5rem; padding-inline: .5rem; }
+}
+
+/* Wide screens use the homepage's portrait and text columns. */
+@media (min-width: 900px) {
+  .card {
+    display: grid;
+    grid-template-columns: minmax(0, 25rem) minmax(0, 30rem);
+    justify-content: center;
+    gap: clamp(4rem, 9vw, 8rem);
+    width: 100%;
+    text-align: left;
+  }
+  .card .portrait { width: 100%; }
+  .card h1 { margin-top: 0; font-size: clamp(3rem, 4.6vw, 4rem); line-height: 1; }
+  .card .role { margin: 1rem 0 0; }
+  .actions { margin: 1.75rem 0 1rem; }
 }

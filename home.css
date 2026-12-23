@@ -68,7 +68,7 @@ h1 {
 
 .cv-btn {
   margin-top: 2rem;
-  border-radius: 3rem;
+  border-radius: .5rem;
   padding: .9rem 1.65rem;
   background: var(--wine);
   color: white;
